@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Litty ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9ec4,#ff5d8f);
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+    animation:zoom 1.5s;
+}
+
+h1{
+    color:#ff2d75;
+    font-size:40px;
+}
+
+p{
+    font-size:20px;
+    color:#444;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff2d75;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#message{
+    display:none;
+    margin-top:20px;
+    font-size:22px;
+    color:#ff2d75;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:25px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+@keyframes zoom{
+from{transform:scale(.5);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+<h1>❤️ Hello Litty ❤️</h1>
+
+<p>
+I made this little surprise just for you.
+</p>
+
+<button onclick="showMessage()">Open ❤️</button>
+
+<div id="message">
+🌸 Litty 🌸<br><br>
+
+You are a wonderful person.<br>
+I hope your smile never disappears.<br>
+Thank you for existing. ❤️
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*4)+"s";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+}
+
+setInterval(createHeart,250);
+</script>
+
+</body>
+</html>

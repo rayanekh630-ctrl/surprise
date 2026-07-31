@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Litty 🖤💙</title>
+
+<title>For Litty 💜</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -19,146 +21,251 @@ font-family:'Poppins',sans-serif;
 }
 
 body{
-background:linear-gradient(-45deg,#000,#180024,#37005d,#0b0013);
-background-size:400% 400%;
-animation:bg 12s ease infinite;
+
 height:100vh;
-overflow:hidden;
+
 display:flex;
+
 justify-content:center;
+
 align-items:center;
+
+overflow:hidden;
+
+background:linear-gradient(-45deg,#000000,#160024,#350052,#000000);
+
+background-size:400% 400%;
+
+animation:bg 12s infinite;
+
 color:white;
+
 }
 
 @keyframes bg{
+
 0%{background-position:0% 50%;}
+
 50%{background-position:100% 50%;}
+
 100%{background-position:0% 50%;}
+
 }
 
 .card{
-width:90%;
-max-width:750px;
-padding:40px;
-border-radius:25px;
-background:rgba(255,255,255,.08);
-backdrop-filter:blur(18px);
-border:1px solid rgba(255,255,255,.15);
-box-shadow:0 0 50px #8a2be2;
-text-align:center;
+
+position:relative;
+
 z-index:10;
+
+width:90%;
+
+max-width:760px;
+
+padding:40px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:0 0 40px #8a2be2;
+
+text-align:center;
+
 animation:fade 2s;
+
 }
 
 h1{
-font-size:60px;
-color:#d57cff;
-text-shadow:0 0 20px #8a2be2;
-animation:pulse 2s infinite;
+
+font-size:55px;
+
+color:#d76cff;
+
+text-shadow:0 0 20px purple;
+
 }
 
 .subtitle{
+
 margin-top:15px;
-font-size:22px;
-opacity:.9;
+
+font-size:20px;
+
 }
 
 button{
+
 margin-top:25px;
-padding:16px 40px;
-border:none;
-border-radius:40px;
-background:#8a2be2;
-color:white;
+
+padding:15px 35px;
+
 font-size:18px;
+
+border:none;
+
+border-radius:35px;
+
+background:#7b2cff;
+
+color:white;
+
 cursor:pointer;
+
 transition:.3s;
-box-shadow:0 0 25px #8a2be2;
+
+box-shadow:0 0 20px purple;
+
 }
 
 button:hover{
+
 transform:scale(1.08);
-box-shadow:0 0 45px #d57cff;
+
+box-shadow:0 0 40px violet;
+
 }
 
-#message,
-#say{
+#message{
+
 display:none;
+
 margin-top:25px;
+
 animation:fade 1.5s;
+
+}
+
+#say{
+
+display:none;
+
+margin-top:20px;
+
+}
+
+input,
+textarea{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+margin-top:15px;
+
+background:#1d1027;
+
+color:white;
+
+font-size:16px;
+
 }
 
 textarea{
-width:100%;
-height:120px;
-margin-top:20px;
-padding:15px;
-background:#140020;
-color:white;
-border:none;
-border-radius:15px;
+
+height:140px;
+
 resize:none;
-font-size:16px;
+
 }
 
 .star{
+
 position:absolute;
+
 width:3px;
+
 height:3px;
+
 background:white;
+
 border-radius:50%;
+
 animation:blink 2s infinite;
+
 }
 
 .heart{
-position:absolute;
-font-size:24px;
-animation:fall linear forwards;
-pointer-events:none;
-}
 
-@keyframes pulse{
-50%{text-shadow:0 0 40px violet;}
+position:absolute;
+
+font-size:22px;
+
+animation:fall linear forwards;
+
+pointer-events:none;
+
 }
 
 @keyframes blink{
+
 50%{opacity:.2;}
+
 }
 
 @keyframes fade{
+
 from{
+
 opacity:0;
+
 transform:translateY(40px);
+
 }
+
 to{
+
 opacity:1;
+
 transform:translateY(0);
+
 }
+
 }
 
 @keyframes fall{
+
 0%{
+
 transform:translateY(-100px);
+
 opacity:1;
+
 }
+
 100%{
+
 transform:translateY(120vh);
+
 opacity:0;
+
 }
+
 }
 
 </style>
+
 </head>
 <body>
 
 <div class="card">
 
-<h1>For Litty 🖤💜</h1>
+<h1>For Litty 💜</h1>
 
 <p class="subtitle" id="typing"></p>
 
 <button onclick="openHeart()">
-💜 Open 
+💜 Open My Heart
 </button>
 
 <div id="message">
@@ -169,19 +276,19 @@ Dear Litty ❤️
 
 <br><br>
 
-I made this little surprise for you.
+I made this website especially for you.
 
-Maybe flowers fade...
+Maybe flowers fade.
 
-Maybe stars disappear...
+Maybe stars disappear.
 
 But beautiful memories never do.
 
 🌹
 
-Thank you for existing.
-
 Keep smiling.
+
+Always.
 
 💜
 
@@ -194,56 +301,60 @@ Keep smiling.
 <div id="say">
 
 <form action="https://formspree.io/f/mzdnqgzr" method="POST">
-<input type="hidden" name="_subject" value="New message from Litty ❤️">
+
+<input type="hidden" name="_subject" value="Message from Litty ❤️">
+
 <input
 type="text"
 name="name"
 placeholder="Your Name"
-style="width:100%;padding:12px;border:none;border-radius:10px;margin-bottom:15px;">
+required>
 
 <textarea
 name="message"
 placeholder="Write anything..."
-style="width:100%;height:120px;padding:15px;border:none;border-radius:10px;"></textarea>
-
-<br><br>
+required></textarea>
 
 <button type="submit">
 Send ❤️
 </button>
 
-</form> 
-</div>
+</form>
 
 </div>
 
-<p style="margin-top:30px;font-size:14px;color:#ccc;">
+</div>
+
+<p style="margin-top:30px;color:#bbb;font-size:14px;">
+
 Made with 💜 by Rayane
+
 </p>
 
 </div>
 
 <audio id="music" loop>
-<source src="parasyte.mp3" type="audio/mpeg">
-</audio>
 
+<source src="parasyte.mp3" type="audio/mpeg">
+
+</audio>
 <script>
 
-const text="Every heartbeat reminds me of you... 💜";
+const text = "Every heartbeat reminds me of you... 💜";
 
-let i=0;
+let i = 0;
 
 function typing(){
 
-if(i<text.length){
+    if(i < text.length){
 
-document.getElementById("typing").innerHTML+=text.charAt(i);
+        document.getElementById("typing").innerHTML += text.charAt(i);
 
-i++;
+        i++;
 
-setTimeout(typing,70);
+        setTimeout(typing,70);
 
-}
+    }
 
 }
 
@@ -251,67 +362,65 @@ typing();
 
 function openHeart(){
 
-document.getElementById("message").style.display="block";
+    document.getElementById("message").style.display="block";
 
-document.getElementById("music").play().catch(()=>{});
+    const music=document.getElementById("music");
+
+    if(music){
+
+        music.play().catch(()=>{});
+
+    }
 
 }
 
 function showSay(){
 
-document.getElementById("say").style.display="block";
-}
-
-
-
-
-alert("Thank you 💜");
-
-document.getElementById("txt").value="";
+    document.getElementById("say").style.display="block";
 
 }
 
 function createHeart(){
 
-const h=document.createElement("div");
+    const heart=document.createElement("div");
 
-h.className="heart";
+    heart.className="heart";
 
-const e=["💜","🖤","🌹","✨"];
+    const emojis=["💜","🖤","🌹","✨"];
 
-h.innerHTML=e[Math.floor(Math.random()*e.length)];
+    heart.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
 
-h.style.left=Math.random()*100+"vw";
+    heart.style.left=Math.random()*100+"vw";
 
-h.style.fontSize=(20+Math.random()*20)+"px";
+    heart.style.fontSize=(20+Math.random()*20)+"px";
 
-h.style.animationDuration=(4+Math.random()*4)+"s";
+    heart.style.animationDuration=(4+Math.random()*4)+"s";
 
-document.body.appendChild(h);
+    document.body.appendChild(heart);
 
-setTimeout(()=>{
+    setTimeout(()=>{
 
-h.remove();
+        heart.remove();
 
-},8000);
+    },8000);
 
 }
 
 setInterval(createHeart,300);
 
-for(let i=0;i<180;i++){
+for(let s=0;s<180;s++){
 
-const s=document.createElement("div");
+    const star=document.createElement("div");
 
-s.className="star";
+    star.className="star";
 
-s.style.left=Math.random()*100+"vw";
+    star.style.left=Math.random()*100+"vw";
 
-s.style.top=Math.random()*100+"vh";
+    star.style.top=Math.random()*100+"vh";
 
-s.style.animationDelay=Math.random()*2+"s";
+    star.style.animationDelay=Math.random()*2+"s";
 
-document.body.appendChild(s);
+    document.body.appendChild(star);
 
 }
 
